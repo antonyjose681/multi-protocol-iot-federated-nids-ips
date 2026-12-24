@@ -1,6 +1,6 @@
 # Privacy-Preserving Multi-Protocol Federated IoT NIDS & Autonomous IPS
 
-**Author:** Antony Jose ([github.com/antonyjose681](https://github.com/antonyjose681) · [Portfolio](https://antonyjose681.github.io))  
+**Author:** Antony Jose ([github.com/antonyjose681](https://github.com/antonyjose681))  
 **Target Platform:** 4× Vicharak AXON RK3588 + 1× Raspberry Pi 5 (SX1302) + Central FL Gateway  
 **Presentation Theme:** Wireless Deep Ocean & Marine Teal *(12-Slide Technical Architecture & Evaluation Case Study)*
 
